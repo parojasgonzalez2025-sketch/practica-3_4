@@ -1,0 +1,60 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    font-family: 'Arial', sans-serif;
+    background-color: #000;
+}
+
+#escenario {
+    width: 100vw;
+    height: 100vh;
+    background-color: #4dc0ca; /* Azul cielo original */
+    position: relative;
+    overflow: hidden;
+    transition: filter 0.3s ease, background-color 0.3s ease;
+}
+
+#marcador {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 20px;
+    z-index: 100;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+}
+
+#pollito {
+    width: 45px;
+    height: 45px;
+    position: absolute;
+    left: 100px;
+    top: 50%;
+    font-size: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 50;
+    user-select: none;
+}
+
+.tubo {
+    width: 80px;
+    background-color: #008000; /* Verde brillante */
+    position: absolute;
+    right: -80px;
+}
+
+/* ESTADO CUANDO PIERDES (COMO EN TU CAPTURA) */
+.game-over#escenario {
+    background-color: #2c5d63; /* Azul oscuro opaco */
+    filter: brightness(0.7);
+}
+
+.game-over #marcador {
+    background-color: #555;
+    color: #222;
+}
